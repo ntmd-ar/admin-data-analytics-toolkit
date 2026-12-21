@@ -1,0 +1,9 @@
+Nro_Comprobante,Cliente,Fecha_Emision,Fecha_Vencimiento,Monto_Total,Total_Cobrado,Saldo_Pendiente,Estado
+A-0001-00001001,Logística Sur SRL,2026-10-01,2026-10-31,450000,450000,0,Pagada
+A-0001-00001002,Distribuidora Norte SA,2026-10-10,2026-10-25,280000,0,280000,Vencida
+A-0001-00001003,Transportes del Oeste SRL,2026-10-15,2026-11-29,620000,300000,320000,Parcial
+A-0001-00001004,Servicios Integrales Beta,2026-11-05,2026-12-05,195000,195000,0,Pagada
+A-0001-00001005,Logística Sur SRL,2026-11-12,2026-12-12,510000,0,510000,Vencida
+A-0001-00001006,Comercializadora Delta SA,2026-11-20,2026-12-20,340000,0,340000,Pendiente
+A-0001-00001007,Distribuidora Norte SA,2026-12-01,2026-12-16,150000,0,150000,Vencida
+A-0001-00001008,Transportes del Oeste SRL,2026-12-05,2027-01-19,410000,0,410000,Por vencer
