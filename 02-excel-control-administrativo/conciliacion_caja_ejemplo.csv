@@ -1,0 +1,9 @@
+Fecha,Concepto,Tipo,Medio_Pago,Monto_Sistema,Monto_Real,Diferencia,Estado,Observaciones
+2026-12-01,Saldo inicial,Ingreso,Efectivo,50000,50000,0,OK,Apertura de caja
+2026-12-01,Cobro Factura A-0001-00001001,Ingreso,Transferencia,450000,450000,0,OK,Acreditado en banco
+2026-12-01,Cobro servicio mostrador,Ingreso,Efectivo,35000,34500,-500,Revisar,Faltante menor en arqueo
+2026-12-01,Pago librería e insumos,Egreso,Efectivo,-12000,-12000,0,OK,Ticket #0412
+2026-12-02,Cobro Factura A-0001-00001004,Ingreso,Billetera Virtual,195000,195000,0,OK,Liquidación instantánea
+2026-12-02,Pago servicio internet,Egreso,Transferencia,-48000,-48000,0,OK,Débito automático
+2026-12-03,Cobro parcial A-0001-00001003,Ingreso,Transferencia,300000,300000,0,OK,Resta saldo pendiente
+2026-12-03,Retiro para depósito bancario,Egreso,Efectivo,-50000,-50000,0,OK,Comprobante depósito #8821
